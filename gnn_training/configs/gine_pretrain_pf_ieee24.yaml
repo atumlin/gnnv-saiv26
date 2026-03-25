@@ -1,0 +1,20 @@
+# GIN+E (Hu et al. ICLR 2020) Power Flow - IEEE 24-bus system
+# "Strategies for Pre-training Graph Neural Networks"
+model:
+  type: gine_pretrain
+  hidden_dim: 32
+  num_layers: 3
+
+training:
+  lr: 0.01
+  weight_decay: 0.0005
+  batch_size: 16
+  num_epochs: 200
+  print_every: 20
+
+data:
+  grid_name: ieee24
+  target_cols: null  # All columns
+
+export:
+  output_dir: outputs

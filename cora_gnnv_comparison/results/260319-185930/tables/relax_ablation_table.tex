@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{Relax-star ablation study. Verified count and per-graph time (s/g) for different relaxation factors. Lower factor means more LP calls skipped.}
+\label{tab:relax_ablation}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{l l r r r r r r r r}
+\toprule
+& & \multicolumn{2}{c}{\textbf{Approx-star}} & \multicolumn{2}{c}{\textbf{Relax (0.9)}} & \multicolumn{2}{c}{\textbf{Relax (0.8)}} & \multicolumn{2}{c}{\textbf{Relax (0.5)}} \\
+\cmidrule(lr){3-4} \cmidrule(lr){5-6} \cmidrule(lr){7-8} \cmidrule(lr){9-10}
+\textbf{Dataset} & $\epsilon$ & Ver. & s/g & Ver. & s/g & Ver. & s/g & Ver. & s/g \\
+\midrule
+\midrule
+\multirow{3}{*}{IEEE-24 CFA} & 0.005 & 99/100 & 0.36 & 99/100 & 0.04 & 99/100 & 0.08 & 99/100 & 0.19 \\
+ & 0.010 & 93/100 & 0.70 & 93/100 & 0.08 & 93/100 & 0.15 & 93/100 & 0.37 \\
+ & 0.020 & 85/100 & 1.46 & 85/100 & 0.15 & 85/100 & 0.30 & 85/100 & 0.75 \\
+\bottomrule
+\end{tabular}
+\end{table}

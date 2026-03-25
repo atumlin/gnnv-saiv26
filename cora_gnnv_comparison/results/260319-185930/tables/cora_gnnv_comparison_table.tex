@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{Comparison of CORA (polyZonotope-based) and GNNV (star-set-based) for graph classification robustness verification. GNNV is evaluated with two reachability methods: approx-star (full LP per uncertain neuron) and relax-star with relaxation factor 0.8. Per-graph time (s/g) reported for fair comparison. Bold indicates the highest verification count per row.}
+\label{tab:cora_gnnv_comparison}
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{l l r r r r r r}
+\toprule
+& & \multicolumn{2}{c}{\textbf{CORA}} & \multicolumn{2}{c}{\textbf{Approx-star}} & \multicolumn{2}{c}{\textbf{Relax-star (0.8)}} \\
+\cmidrule(lr){3-4} \cmidrule(lr){5-6} \cmidrule(lr){7-8}
+\textbf{Dataset} & $\epsilon$ & Verified & s/g & Verified & s/g & Verified & s/g \\
+\midrule
+\midrule
+\multirow{3}{*}{IEEE-24 CFA} & 0.005 & 86/100 & 0.03 & \\textbf{99/100} & 0.36 & \\textbf{99/100} & 0.08 \\
+ & 0.010 & 82/100 & 0.02 & \\textbf{93/100} & 0.70 & \\textbf{93/100} & 0.15 \\
+ & 0.020 & 73/100 & 0.03 & \\textbf{85/100} & 1.46 & \\textbf{85/100} & 0.30 \\
+\bottomrule
+\end{tabular}
+\end{table}

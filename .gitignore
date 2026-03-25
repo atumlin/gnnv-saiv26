@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# MATLAB
+*.asv
+
+# Large CORA test data (not needed for artifact)
+cora_gnn_verification/cora/models/
+cora_gnn_verification/cora/unitTests/
+cora_gnn_verification/experiments/models/Cora_*/
+
+# Large logs
+*.log

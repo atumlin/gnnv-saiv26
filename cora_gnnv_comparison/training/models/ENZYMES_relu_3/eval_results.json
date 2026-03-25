@@ -1,0 +1,18 @@
+{
+  "test_loss_mean": 7.733985392252604,
+  "test_accuracy": 0.6,
+  "best_epoch": 1500,
+  "activation": "relu",
+  "seed": 3,
+  "config": {
+    "hidden_channels": 64,
+    "num_gcn_layers": 3,
+    "num_lin_layers": 1,
+    "batch_size": 256,
+    "lr": 0.003,
+    "weight_decay": 0.0,
+    "epochs": 20000,
+    "eval_freq": 100,
+    "patience": 10
+  }
+}

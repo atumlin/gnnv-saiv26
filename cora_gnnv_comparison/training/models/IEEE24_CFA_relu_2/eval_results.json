@@ -1,0 +1,8 @@
+{
+  "test_accuracy": 0.8070964517741129,
+  "test_balanced_accuracy": 0.6043841527796906,
+  "best_val_acc": 0.81,
+  "seed": 2,
+  "epochs": 300,
+  "learning_rate": 0.01
+}

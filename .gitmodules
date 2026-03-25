@@ -1,0 +1,4 @@
+[submodule "nnv"]
+	path = nnv
+	url = git@github.com:atumlin/nnv.git
+	branch = saiv26-artifact

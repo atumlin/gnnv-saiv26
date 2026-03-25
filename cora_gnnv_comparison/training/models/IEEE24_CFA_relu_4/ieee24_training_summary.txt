@@ -1,0 +1,58 @@
+================================================================================
+CASCADING FAILURE GCN TRAINING SUMMARY - IEEE24
+================================================================================
+
+TRAINING CONFIGURATION:
+----------------------------------------
+Grid Name: ieee24
+Training Started: 2026-03-19 10:58:42
+Training Ended: 2026-03-19 11:03:47
+Total Training Time: 304.23 seconds (5.1 minutes)
+Average Time per Epoch: 0.98 seconds
+Number of Epochs: 300
+Learning Rate: 0.01
+Device Used: cuda
+Model Parameters: 2306
+
+DATASET INFORMATION:
+----------------------------------------
+Training Samples: 16999
+Validation Samples: 1000
+Test Samples: 2001
+Training Class Distribution: [13502, 3497] (stable vs unstable)
+Validation Class Distribution: [794, 206] (stable vs unstable)
+Test Class Distribution: [1590, 411] (stable vs unstable)
+
+FINAL RESULTS:
+----------------------------------------
+Best Validation Accuracy: 0.8070
+Final Test Accuracy: 0.8141
+Final Test Balanced Accuracy: 0.6178
+
+TRAINING PROGRESS LOG:
+----------------------------------------
+Epoch    Train Loss   Val Acc    Val Bal Acc  Epoch Time   Cumulative  
+----------------------------------------------------------------------
+20       0.4153       0.8070     0.5711       1.0          19.8        
+40       0.4172       0.8060     0.5597       1.0          39.2        
+60       0.4188       0.7940     0.5000       1.0          58.5        
+80       0.4172       0.7940     0.5000       1.0          78.1        
+100      0.4145       0.7940     0.5000       1.0          97.8        
+120      0.4154       0.8030     0.5884       1.0          117.2       
+140      0.4179       0.8070     0.6718       1.0          137.0       
+160      0.4148       0.8060     0.7125       1.0          156.8       
+180      0.4131       0.7940     0.5000       1.0          176.4       
+200      0.4159       0.8040     0.5836       1.0          195.9       
+220      0.4171       0.8050     0.7046       1.0          215.7       
+240      0.4151       0.8040     0.6932       1.0          235.4       
+260      0.4178       0.7940     0.5000       1.0          255.1       
+280      0.4163       0.8040     0.7040       1.0          274.7       
+300      0.4163       0.8030     0.5884       1.0          294.1       
+
+================================================================================
+Files exported:
+- ieee24_cascading_data_export.json (data and predictions)
+- ieee24_cascading_model_export.json (model weights)
+- ieee24_training_summary.txt (this training summary)
+All files saved to: /home/verivital/Anne/dev/gnnv2/cora_gnnv_comparison/training/models/IEEE24_CFA_relu_4
+================================================================================
