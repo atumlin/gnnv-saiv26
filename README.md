@@ -2,10 +2,11 @@
 
 Code artifact for the paper:
 
-> **Graph Neural Network Verification with GraphStar Sets**
-> Anne Tumlin, Diego Manzanas Lopez, Zhenxuan Shao, Tyler Derr, Taylor T. Johnson
+> **Reachability-Based Formal Verification of Graph Neural Networks with Node and Edge Features**
+> Anne M. Tumlin, Ben Wooding, Zhenxuan Shao, Diego Manzanas Lopez, Tyler Derr, Taylor T. Johnson
 > Vanderbilt University
-> SAIV 2026
+> *AI Verification (SAIV 2026)*, Lecture Notes in Computer Science, vol. 16831, pp. 271–298. Springer, Cham.
+> DOI: [10.1007/978-3-032-32357-6_13](https://doi.org/10.1007/978-3-032-32357-6_13)
 
 ## Overview
 
@@ -64,3 +65,22 @@ gnnv-saiv26/
 - MATLAB R2024a with Optimization Toolbox
 - Python 3.10+ with PyTorch and PyTorch Geometric
 - 64 GB RAM recommended for IEEE-118 experiments
+
+## Citation
+
+If you use this code, please cite:
+
+```bibtex
+@inproceedings{tumlin2027gnnv,
+  author    = {Tumlin, Anne M. and Wooding, Ben and Shao, Zhenxuan and Manzanas Lopez, Diego and Derr, Tyler and Johnson, Taylor T.},
+  title     = {Reachability-Based Formal Verification of Graph Neural Networks with Node and Edge Features},
+  booktitle = {AI Verification (SAIV 2026)},
+  editor    = {Avni, Guy and Schilling, Christian},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {16831},
+  pages     = {271--298},
+  publisher = {Springer, Cham},
+  year      = {2027},
+  doi       = {10.1007/978-3-032-32357-6_13}
+}
+```
